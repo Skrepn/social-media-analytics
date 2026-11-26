@@ -1,0 +1,465 @@
+[
+ {
+  "platform": "vk",
+  "page": "cafe_vk",
+  "id": 100,
+  "date": 1790866800,
+  "likes": {
+   "count": 88
+  },
+  "comments": {
+   "count": 12
+  },
+  "reposts": {
+   "count": 0
+  },
+  "views": {
+   "count": 1648
+  },
+  "reach": 3481
+ },
+ {
+  "platform": "vk",
+  "page": "cafe_vk",
+  "id": 101,
+  "date": 1791050400,
+  "likes": {
+   "count": 53
+  },
+  "comments": {
+   "count": 11
+  },
+  "reposts": {
+   "count": 0
+  },
+  "views": {
+   "count": 2539
+  },
+  "reach": 2239
+ },
+ {
+  "platform": "vk",
+  "page": "cafe_vk",
+  "id": 102,
+  "date": 1791180000,
+  "likes": {
+   "count": 57
+  },
+  "comments": {
+   "count": 8
+  },
+  "reposts": {
+   "count": 1
+  },
+  "views": {
+   "count": 1992
+  },
+  "reach": 1985
+ },
+ {
+  "platform": "vk",
+  "page": "cafe_vk",
+  "id": 103,
+  "date": 1791396900,
+  "likes": {
+   "count": 33
+  },
+  "comments": {
+   "count": 11
+  },
+  "reposts": {
+   "count": 1
+  },
+  "views": {
+   "count": 1957
+  },
+  "reach": 3091
+ },
+ {
+  "platform": "vk",
+  "page": "cafe_vk",
+  "id": 104,
+  "date": 1791568800,
+  "likes": {
+   "count": 66
+  },
+  "comments": {
+   "count": 11
+  },
+  "reposts": {
+   "count": 6
+  },
+  "views": {
+   "count": 1601
+  },
+  "reach": 2252
+ },
+ {
+  "platform": "vk",
+  "page": "cafe_vk",
+  "id": 105,
+  "date": 1791700200,
+  "likes": {
+   "count": 38
+  },
+  "comments": {
+   "count": 6
+  },
+  "reposts": {
+   "count": 6
+  },
+  "views": {
+   "count": 1795
+  },
+  "reach": 2907
+ },
+ {
+  "platform": "vk",
+  "page": "cafe_vk",
+  "id": 106,
+  "date": 1791873000,
+  "likes": {
+   "count": 49
+  },
+  "comments": {
+   "count": 10
+  },
+  "reposts": {
+   "count": 2
+  },
+  "views": {
+   "count": 1711
+  },
+  "reach": 2991
+ },
+ {
+  "platform": "vk",
+  "page": "cafe_vk",
+  "id": 107,
+  "date": 1792089000,
+  "likes": {
+   "count": 42
+  },
+  "comments": {
+   "count": 7
+  },
+  "reposts": {
+   "count": 1
+  },
+  "views": {
+   "count": 2621
+  },
+  "reach": 3258
+ },
+ {
+  "platform": "vk",
+  "page": "cafe_vk",
+  "id": 108,
+  "date": 1792218600,
+  "likes": {
+   "count": 33
+  },
+  "comments": {
+   "count": 11
+  },
+  "reposts": {
+   "count": 3
+  },
+  "views": {
+   "count": 2516
+  },
+  "reach": 3193
+ },
+ {
+  "platform": "vk",
+  "page": "cafe_vk",
+  "id": 109,
+  "date": 1792433700,
+  "likes": {
+   "count": 50
+  },
+  "comments": {
+   "count": 9
+  },
+  "reposts": {
+   "count": 7
+  },
+  "views": {
+   "count": 2240
+  },
+  "reach": 2413
+ },
+ {
+  "platform": "vk",
+  "page": "cafe_vk",
+  "id": 110,
+  "date": 1792576800,
+  "likes": {
+   "count": 45
+  },
+  "comments": {
+   "count": 3
+  },
+  "reposts": {
+   "count": 4
+  },
+  "views": {
+   "count": 2575
+  },
+  "reach": 2813
+ },
+ {
+  "platform": "vk",
+  "page": "cafe_vk",
+  "id": 111,
+  "date": 1792769400,
+  "likes": {
+   "count": 92
+  },
+  "comments": {
+   "count": 6
+  },
+  "reposts": {
+   "count": 1
+  },
+  "views": {
+   "count": 1741
+  },
+  "reach": 2848
+ },
+ {
+  "platform": "vk",
+  "page": "cafe_vk",
+  "id": 112,
+  "date": 1792940400,
+  "likes": {
+   "count": 81
+  },
+  "comments": {
+   "count": 4
+  },
+  "reposts": {
+   "count": 7
+  },
+  "views": {
+   "count": 2363
+  },
+  "reach": 1880
+ },
+ {
+  "platform": "vk",
+  "page": "cafe_vk",
+  "id": 113,
+  "date": 1793082600,
+  "likes": {
+   "count": 66
+  },
+  "comments": {
+   "count": 7
+  },
+  "reposts": {
+   "count": 5
+  },
+  "views": {
+   "count": 2923
+  },
+  "reach": 2517
+ },
+ {
+  "platform": "vk",
+  "page": "cafe_vk",
+  "id": 114,
+  "date": 1793297700,
+  "likes": {
+   "count": 67
+  },
+  "comments": {
+   "count": 9
+  },
+  "reposts": {
+   "count": 1
+  },
+  "views": {
+   "count": 1691
+  },
+  "reach": 2352
+ },
+ {
+  "platform": "vk",
+  "page": "cafe_vk",
+  "id": 115,
+  "date": 1793460600,
+  "likes": {
+   "count": 54
+  },
+  "comments": {
+   "count": 2
+  },
+  "reposts": {
+   "count": 4
+  },
+  "views": {
+   "count": 2825
+  },
+  "reach": 2983
+ },
+ {
+  "platform": "vk",
+  "page": "cafe_vk",
+  "id": 105,
+  "date": 1791700200,
+  "likes": {
+   "count": 38
+  },
+  "comments": {
+   "count": 6
+  },
+  "reposts": {
+   "count": 6
+  },
+  "views": {
+   "count": 1795
+  },
+  "reach": 2907
+ },
+ {
+  "platform": "telegram",
+  "page": "rival_tg",
+  "id": 500,
+  "date": "2026-10-02T20:30",
+  "reactions": 66,
+  "replies": 5,
+  "forwards": 1,
+  "views": 2145
+ },
+ {
+  "platform": "telegram",
+  "page": "rival_tg",
+  "id": 501,
+  "date": "2026-10-04T20:00",
+  "reactions": 88,
+  "replies": 1,
+  "forwards": 8,
+  "views": 1320
+ },
+ {
+  "platform": "telegram",
+  "page": "rival_tg",
+  "id": 502,
+  "date": "2026-10-06T12:30",
+  "reactions": 28,
+  "replies": 3,
+  "forwards": 7,
+  "views": 2000
+ },
+ {
+  "platform": "telegram",
+  "page": "rival_tg",
+  "id": 503,
+  "date": "2026-10-08T20:00",
+  "reactions": 45,
+  "replies": 7,
+  "forwards": 7,
+  "views": 2325
+ },
+ {
+  "platform": "telegram",
+  "page": "rival_tg",
+  "id": 504,
+  "date": "2026-10-10T20:00",
+  "reactions": 70,
+  "replies": 8,
+  "forwards": 5,
+  "views": 2050
+ },
+ {
+  "platform": "telegram",
+  "page": "rival_tg",
+  "id": 505,
+  "date": "2026-10-12T20:30",
+  "reactions": 51,
+  "replies": 2,
+  "forwards": 2,
+  "views": 1560
+ },
+ {
+  "platform": "telegram",
+  "page": "rival_tg",
+  "id": 506,
+  "date": "2026-10-14T12:00",
+  "reactions": 34,
+  "replies": 0,
+  "forwards": 8,
+  "views": 2406
+ },
+ {
+  "platform": "telegram",
+  "page": "rival_tg",
+  "id": 507,
+  "date": "2026-10-16T12:30",
+  "reactions": 38,
+  "replies": 0,
+  "forwards": 3,
+  "views": 2058
+ },
+ {
+  "platform": "telegram",
+  "page": "rival_tg",
+  "id": 508,
+  "date": "2026-10-18T20:30",
+  "reactions": 42,
+  "replies": 8,
+  "forwards": 10,
+  "views": 2541
+ },
+ {
+  "platform": "telegram",
+  "page": "rival_tg",
+  "id": 509,
+  "date": "2026-10-20T10:30",
+  "reactions": 55,
+  "replies": 6,
+  "forwards": 7,
+  "views": 2017
+ },
+ {
+  "platform": "telegram",
+  "page": "rival_tg",
+  "id": 510,
+  "date": "2026-10-22T20:00",
+  "reactions": 75,
+  "replies": 6,
+  "forwards": 1,
+  "views": 1590
+ },
+ {
+  "platform": "telegram",
+  "page": "rival_tg",
+  "id": 511,
+  "date": "2026-10-24T10:00",
+  "reactions": 48,
+  "replies": 2,
+  "forwards": 2,
+  "views": 1896
+ },
+ {
+  "platform": "telegram",
+  "page": "rival_tg",
+  "id": 512,
+  "date": "2026-10-26T10:00",
+  "reactions": 20,
+  "replies": 9,
+  "forwards": 3,
+  "views": 2298
+ },
+ {
+  "platform": "telegram",
+  "page": "rival_tg",
+  "id": 513,
+  "date": "2026-10-28T10:30",
+  "reactions": 59,
+  "replies": 0,
+  "forwards": 2,
+  "views": 1625
+ }
+]

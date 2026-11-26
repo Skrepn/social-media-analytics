@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+
+# Java
+out/
+*.class
+
+# редакторы
+.vscode/
+.idea/
