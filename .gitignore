@@ -1,10 +1,16 @@
 # Python
 __pycache__/
 *.pyc
+.pytest_cache/
+.coverage
+htmlcov/
 
 # Java
 out/
 *.class
+
+# настоящие параметры подключения к базе
+*.env
 
 # редакторы
 .vscode/

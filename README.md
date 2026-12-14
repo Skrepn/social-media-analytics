@@ -9,24 +9,37 @@
 - три лучшие публикации;
 - лучшее время выхода публикаций.
 
-Задача решена два раза: процедурно на Python и объектно-ориентированно на Java. На одних и тех же данных обе версии выдают одинаковый результат.
+Задача решена два раза: процедурно на Python и объектно-ориентированно на Java. На одних и тех же данных обе версии выдают одинаковый результат, это проверяют тесты. Данные хранятся в базе PostgreSQL, физическая модель лежит в папке `db`.
 
 ## Структура
 
 ```
-social_analytics/          процедурная версия на Python
+social_analytics/            процедурная версия на Python
   analytics.py
   data/
-    posts.json             тестовые публикации (31 запись, одна повторяется)
-    followers.json         снимки числа подписчиков за октябрь 2026
-social_analytics_java/     объектно-ориентированная версия на Java
-  src/analytics/           классы программы
-  lib/gson-2.11.0.jar      библиотека для чтения JSON
+    posts.json               тестовые публикации (31 запись, одна повторяется)
+    followers.json           снимки числа подписчиков за октябрь 2026
+  tests/
+    test_analytics.py        тесты pytest
+    expected_output.txt      эталонный вывод для обеих версий
+social_analytics_java/       объектно-ориентированная версия на Java
+  src/analytics/             классы программы
+  test/analytics/            тесты JUnit 5
+  lib/                       Gson и JUnit
+db/                          база данных PostgreSQL
+  create_db.sql              роль и база (выполняется под postgres)
+  schema.sql                 таблицы, ключи, индексы, представление
+  seed.sql                   справочники и демонстрационный проект
+  load_data.py               загрузка тестовых данных в базу
+  connection.env.example     пример параметров подключения
+docs/                        схемы: IDEF0, модели данных, блок-схемы, UML
+pyproject.toml               настройки pytest, coverage и pylint
+requirements-dev.txt         пакеты для тестов и базы
 ```
 
 ## Запуск версии на Python
 
-Нужен Python 3.10 или новее, сторонние пакеты не используются.
+Нужен Python 3.10 или новее, для самой программы сторонние пакеты не нужны.
 
 ```
 cd social_analytics
@@ -44,6 +57,40 @@ java -cp "out;lib/gson-2.11.0.jar" analytics.Main
 ```
 
 В Linux и macOS в параметре `-cp` вместо `;` ставится `:`.
+
+## Тесты и проверка качества
+
+```
+pip install -r requirements-dev.txt
+python -m pytest -v
+python -m pytest --cov
+python -m pylint social_analytics/analytics.py db/load_data.py
+```
+
+Тесты Java:
+
+```
+cd social_analytics_java
+javac -encoding UTF-8 -Xlint:all -cp "lib/gson-2.11.0.jar;lib/junit-platform-console-standalone-1.11.4.jar" -d out src/analytics/*.java test/analytics/*.java
+java -jar lib/junit-platform-console-standalone-1.11.4.jar execute --include-engine=junit-jupiter --details=tree -cp "out;lib/gson-2.11.0.jar" --select-package analytics
+```
+
+При каждой отправке на GitHub те же проверки запускаются автоматически (`.github/workflows/tests.yml`).
+
+## База данных
+
+1. Под пользователем postgres выполнить `db/create_db.sql`.
+2. Задать параметры подключения как в `db/connection.env.example` (переменные PGHOST, PGPORT, PGDATABASE, PGUSER, PGPASSWORD).
+3. Создать таблицы и загрузить данные:
+
+```
+psql -f db/schema.sql
+psql -f db/seed.sql
+python db/load_data.py
+psql -c "SELECT * FROM page_metrics"
+```
+
+Повторный запуск `load_data.py` ничего не дублирует: повторы отсекает уникальный ключ (страница, номер записи). Представление `page_metrics` считает показатели прямо в базе, они совпадают с выводом программы.
 
 ## Пример вывода
 
