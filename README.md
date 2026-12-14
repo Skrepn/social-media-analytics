@@ -32,7 +32,6 @@ db/                          база данных PostgreSQL
   seed.sql                   справочники и демонстрационный проект
   load_data.py               загрузка тестовых данных в базу
   connection.env.example     пример параметров подключения
-docs/                        схемы: IDEF0, модели данных, блок-схемы, UML
 pyproject.toml               настройки pytest, coverage и pylint
 requirements-dev.txt         пакеты для тестов и базы
 ```
