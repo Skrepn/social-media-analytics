@@ -22,7 +22,7 @@ public class VkPostParser extends AbstractPostParser {
         return new Post((String) raw.get("page"),
                 ((Number) raw.get("id")).longValue(), published,
                 count(raw, "likes"), count(raw, "comments"),
-                count(raw, "reposts"), count(raw, "views"),
+                count(raw, "reposts"), optionalCount(raw, "views"),
                 reach == null ? null : number(reach));
     }
 }

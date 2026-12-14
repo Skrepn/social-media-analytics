@@ -27,10 +27,12 @@ public class Main {
 
     public static void main(String[] args) throws IOException {
         String dir = args.length > 0 ? args[0] : "../social_analytics/data";
-        Path dataDir = Paths.get(dir);
-        PrintStream out = new PrintStream(
-                new FileOutputStream(FileDescriptor.out), true, "UTF-8");
+        run(Paths.get(dir), new PrintStream(
+                new FileOutputStream(FileDescriptor.out), true, "UTF-8"));
+    }
 
+    // вся работа программы, вынесена отдельно, чтобы ее можно было тестировать
+    static void run(Path dataDir, PrintStream out) throws IOException {
         // чтобы добавить площадку, достаточно дописать сюда новый парсер
         List<PostParser> parsers =
                 List.of(new VkPostParser(), new TelegramPostParser());
@@ -74,6 +76,15 @@ public class Main {
 
         for (Page page : pages.values()) {
             Page.FollowerChange change = page.followerChange();
+            if (change == null) {
+                report.writeSkipped(page, "нет снимков подписчиков");
+                continue;
+            }
+            // для ER берем число подписчиков на конец периода
+            if (change.last == 0) {
+                report.writeSkipped(page, "подписчиков 0");
+                continue;
+            }
             Map<String, OptionalDouble> values = new LinkedHashMap<>();
             for (Metric metric : metrics) {
                 values.put(metric.name(),

@@ -10,11 +10,11 @@ public class Post {
     private final int likes;
     private final int comments;
     private final int reposts;
-    private final int views;
+    private final Integer views;   // null, если просмотры неизвестны
     private final Integer reach;   // null, если охват неизвестен
 
     public Post(String page, long id, LocalDateTime published, int likes,
-                int comments, int reposts, int views, Integer reach) {
+                int comments, int reposts, Integer views, Integer reach) {
         this.page = page;
         this.id = id;
         this.published = published;
@@ -30,7 +30,7 @@ public class Post {
     public LocalDateTime getPublished() { return published; }
     public int getLikes() { return likes; }
     public int getComments() { return comments; }
-    public int getViews() { return views; }
+    public Integer getViews() { return views; }
     public Integer getReach() { return reach; }
 
     public int reactions() {

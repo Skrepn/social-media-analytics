@@ -26,6 +26,10 @@ public class Page {
     // смотрим разницу между соседними снимками,
     // плюс идет в прирост, минус в спад
     public FollowerChange followerChange() {
+        // по новой странице снимков может еще не быть
+        if (snapshots.isEmpty()) {
+            return null;
+        }
         List<FollowerSnapshot> sorted = new ArrayList<>(snapshots);
         sorted.sort(Comparator.comparing(FollowerSnapshot::getDate));
         int gain = 0;

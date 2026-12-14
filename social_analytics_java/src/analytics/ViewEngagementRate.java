@@ -9,6 +9,11 @@ public class ViewEngagementRate extends AveragePerPostMetric {
 
     @Override
     protected OptionalDouble perPost(Post post, int followers) {
-        return OptionalDouble.of(post.reactions() * 100.0 / post.getViews());
+        Integer views = post.getViews();
+        // без просмотров пост пропускаем, иначе деление на ноль
+        if (views == null || views == 0) {
+            return OptionalDouble.empty();
+        }
+        return OptionalDouble.of(post.reactions() * 100.0 / views);
     }
 }

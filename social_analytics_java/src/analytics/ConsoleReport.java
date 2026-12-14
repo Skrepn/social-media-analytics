@@ -55,4 +55,11 @@ public class ConsoleReport implements ReportWriter {
                     best.posts));
         }
     }
+
+    @Override
+    public void writeSkipped(Page page, String reason) {
+        out.println();
+        out.println(f("Страница %s: %s, показатели не считаются",
+                page.getName(), reason));
+    }
 }

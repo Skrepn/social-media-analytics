@@ -25,4 +25,12 @@ public abstract class AbstractPostParser implements PostParser {
         Map<String, Object> inner = (Map<String, Object>) raw.get(field);
         return number(inner.get("count"));
     }
+
+    // у старых постов вк не отдает просмотры, тогда возвращаем null
+    @SuppressWarnings("unchecked")
+    protected static Integer optionalCount(Map<String, Object> raw,
+                                           String field) {
+        Map<String, Object> inner = (Map<String, Object>) raw.get(field);
+        return inner == null ? null : number(inner.get("count"));
+    }
 }

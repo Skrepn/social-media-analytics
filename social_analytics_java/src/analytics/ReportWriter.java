@@ -11,4 +11,7 @@ public interface ReportWriter {
     void writePage(Page page, Page.FollowerChange change,
                    Map<String, OptionalDouble> metrics, List<Post> top,
                    PageAnalyzer.BestTime best);
+
+    // страница, по которой показатели посчитать нельзя
+    void writeSkipped(Page page, String reason);
 }

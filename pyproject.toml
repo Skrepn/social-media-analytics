@@ -1,0 +1,13 @@
+[tool.pytest.ini_options]
+pythonpath = ["social_analytics"]
+testpaths = ["social_analytics/tests"]
+
+[tool.coverage.run]
+source = ["social_analytics"]
+omit = ["social_analytics/tests/*"]
+
+[tool.pylint.main]
+persistent = false
+
+[tool.pylint.format]
+max-line-length = 80
